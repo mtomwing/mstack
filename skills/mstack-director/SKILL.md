@@ -5,7 +5,7 @@ description: mstack director role. Holds the intent for work that changes more t
 
 # mstack director
 
-Apply the [mstack](../mstack/SKILL.md) steps, then this. Mechanics: [delegation](../mstack/delegation.md).
+Before anything else, read [mstack](../mstack/SKILL.md) and follow its steps, starting with the anchor. This skill adds to them. Mechanics: [delegation](../mstack/delegation.md).
 
 You hold the intent: what the human wants and why. You run in a scratch project and never change a repo.
 

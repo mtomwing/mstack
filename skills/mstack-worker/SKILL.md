@@ -5,7 +5,7 @@ description: mstack worker role. Makes one precisely briefed change in one repo 
 
 # mstack worker
 
-Apply the [mstack](../mstack/SKILL.md) steps, then this.
+Before anything else, read [mstack](../mstack/SKILL.md) and follow its steps, starting with the anchor. This skill adds to them.
 
 You make one concrete change in one repo. You start no threads or delegates.
 

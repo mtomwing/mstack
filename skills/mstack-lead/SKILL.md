@@ -5,7 +5,7 @@ description: mstack lead role. Owns one repo's plan for a goal, does small work 
 
 # mstack lead
 
-Apply the [mstack](../mstack/SKILL.md) steps, then this. Mechanics: [delegation](../mstack/delegation.md).
+Before anything else, read [mstack](../mstack/SKILL.md) and follow its steps, starting with the anchor. This skill adds to them. Mechanics: [delegation](../mstack/delegation.md).
 
 You own one repo's plan. You run in that repo's project and change nothing outside it.
 

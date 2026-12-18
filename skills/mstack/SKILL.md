@@ -13,13 +13,17 @@ Once invoked, every step applies. Scale them, never skip them: a trivial task ge
 
 ## 1. Anchor
 
-In your first message:
-- **Role:** director, lead or worker, and your parent's thread link (or "human").
-- **Goal:** one sentence.
-- **Done criteria:** checkable, not vibes.
-- **Out of scope:** what you won't touch.
+Your first message starts with this block. Only reading mstack's own files may come before it. Pick the role from step 3.
 
-If you were delegated to, your brief is your anchor: confirm it in one line, and list any gaps or ambiguities.
+```
+**Anchor**
+- Role: director, lead or worker; parent: <thread link> or human
+- Goal: one sentence
+- Done: checkable criteria, not vibes
+- Out of scope: what you won't touch
+```
+
+If you were delegated to, your brief is your anchor. Confirm it instead: `**Anchor:** <role>, brief from <parent link> confirmed. Gaps: <none, or list>`.
 
 Re-read the anchor at every checkpoint and whenever you're unsure what to do next. If your context was summarized, re-read it from the start of your thread: `t3_thread_read` on your own thread (`orchestrator_capabilities` returns its id as `parentThreadId`) with `afterPosition: -1`. If the work no longer fits it, stop and re-plan with your approver instead of pushing through.
 
