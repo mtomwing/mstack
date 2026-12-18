@@ -2,14 +2,18 @@
 
 Environment-specific settings. Skills read this; a fork for another environment edits this file.
 
+## Stakes
+
+Low. I'm the product owner: I care about outcomes and core principles, not every implementation detail.
+
 ## Harness
 
 - Default: Claude (`claudeAgent`).
-- Alternate: GitHub Copilot (`acpRegistry_github_copilot`). Use it for a different model family, e.g. reviews.
+- Alternate: GitHub Copilot (`acpRegistry_github_copilot`).
 
 ## Model tiers
 
-First entry is the default. The second is a different family, for reviews and second opinions. Values are T3 `target` fields.
+Values are T3 `target` fields. The alternate is a different model family, for reviews and second opinions.
 
 | Tier | Default | Alternate |
 | --- | --- | --- |
@@ -19,4 +23,4 @@ First entry is the default. The second is a different family, for reviews and se
 
 ## Repos
 
-- Clone root: `~/dev`. Clone `<repo>` to `~/dev/<repo>`.
+Clone `<repo>` to `~/dev/<repo>`.
