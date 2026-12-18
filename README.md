@@ -35,7 +35,7 @@ The details live in the skills that enforce them, not here.
 
 ## How it fits together
 
-- **One entrypoint.** A small skill loads these principles and routes to the right skill, so I never have to remember to invoke anything.
+- **One entrypoint.** I start large work with `/mstack`. It loads these principles and routes to every other skill, so I never invoke those myself. Managers seed it into every delegate.
 - **Orchestration.** A manager agent delegates downward to split context and cost, not to mirror an org chart.
 - **Self-improvement.** A skill mines agent transcripts and proposes changes to mstack for my review.
 - **Profiles.** Stakes, friction, model tiers and workplace rules live in a profile or the agent's instructions, never in project repos.
