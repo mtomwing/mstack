@@ -88,3 +88,4 @@ Keep a list of your open children (thread links and task ids) in your messages. 
 - Check each report's proof against its done criteria. Spot-check claims that matter: run the test, read the file.
 - Unmet or unproven: re-brief or re-plan. Don't paper over it.
 - Your final proof covers the whole goal and lists every child's outcome.
+- Settle each child thread once you accept its result (`t3_thread_organize`, `action: "settle"`, its `threadId`). Then settle your own.

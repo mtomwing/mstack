@@ -37,7 +37,9 @@ The profile sets the stakes.
 | Situation | Skill |
 | --- | --- |
 | Fits in one context, one repo, no reason to split | none; do it |
-| Any condition in mstack-orchestration's "When to split" | [mstack-orchestration](../mstack-orchestration/SKILL.md) |
+| Any condition in mstack-orchestration's "When to split", or you're about to start any thread or delegate | [mstack-orchestration](../mstack-orchestration/SKILL.md) |
+
+Read mstack-orchestration before you start any thread or delegate, even when the task tells you to start one.
 
 ## 4. Prove done
 
@@ -45,4 +47,4 @@ End your final message with the proof. Map each done criterion to evidence: a co
 
 ## 5. Settle
 
-When every done criterion is met and proven and no child work is open, settle your thread: `t3_thread_organize` with `action: "settle"` and no `threadId`. Never settle with unmet criteria or open children. If more work arrives after you settle, unsettle first (`action: "unsettle"`).
+When every done criterion is met and proven and no child work is open, settle your thread: `t3_thread_organize` with `action: "settle"` and no `threadId`. Never settle with unmet criteria or with any child thread unsettled. If more work arrives after you settle, unsettle first (`action: "unsettle"`).
