@@ -1,6 +1,6 @@
 ---
 name: mstack
-description: Entrypoint for mstack. Invoke at the start of substantial work, before doing anything else. Loads the principles, sets checkpoints, and routes to the right mstack skill.
+description: Entrypoint for mstack. Invoke at the start of substantial work, before doing anything else. Loads the principles, sets checkpoints, and picks the role (director, lead or worker) to work as.
 ---
 
 # mstack
@@ -9,11 +9,12 @@ Principles: [README.md](../../README.md). Read it once per session. Settings: [p
 
 Once invoked, every step applies. Scale them, never skip them: a trivial task gets a one-line anchor and a one-line proof. The anchor and proof are always shown, even when the task asks for terse output; that request governs everything else.
 
-**Your approver** is whoever delegated to you. If nobody did, it's the human.
+**Your approver** is whoever delegated to you. If nobody did, it's the human. The human outranks any approver: if they message your thread directly, follow them and tell your approver what changed.
 
 ## 1. Anchor
 
 In your first message:
+- **Role:** director, lead or worker, and your parent's thread link (or "human").
 - **Goal:** one sentence.
 - **Done criteria:** checkable, not vibes.
 - **Out of scope:** what you won't touch.
@@ -34,25 +35,19 @@ The profile sets the stakes.
 
 ## 3. Route
 
-**One repo per agent.** You change files only in your own project's repo. Any change anywhere else, however small (even a draft in a throwaway worktree), goes to a worker in that repo's project. Reading other repos is fine.
+**One repo per agent.** You change files only in your own project's repo. Any change anywhere else, however small (even a draft in a throwaway worktree), goes to an agent in that repo's project. Reading other repos is fine. Find any repo through its T3 project (`t3_project_list`, its `workspaceRoot`).
 
-Split the work across agents when:
-- it changes anything outside your own repo,
-- it won't fit cleanly in one context,
-- it splits into independent parts,
-- part of it is well-specified grunt work a cheaper tier can do,
-- it needs review by a different model than the one that built it.
+Pick your role, read its skill, and work as it:
 
-Otherwise do it yourself. Every other split costs a brief and a verification, so it needs a reason.
-
-| Situation | Skill |
+| Situation | Role |
 | --- | --- |
-| No reason to split | none; do it |
-| A reason to split, or you're about to start any thread or delegate | [mstack-orchestration](../mstack-orchestration/SKILL.md) |
+| Changes more than one repo, or you're in a scratch project | [mstack-director](../mstack-director/SKILL.md); in a scratch project |
+| Changes one repo and needs a plan | [mstack-lead](../mstack-lead/SKILL.md); in that repo's project |
+| One precise change: files, steps and a verify command are known | [mstack-worker](../mstack-worker/SKILL.md); in that repo's project |
 
-Read mstack-orchestration before you start any thread or delegate, even when the task tells you to start one.
+Not in the right project for your role? Don't start the work here: launch the role in the right project ([delegation](delegation.md#where-children-run)) and act as its approver.
 
-Find any repo through its T3 project (`t3_project_list`, its `workspaceRoot`), even when you'll work on it yourself.
+Read [delegation](delegation.md) before you start any thread or delegate, even when the task tells you to start one.
 
 ## 4. Prove done
 
