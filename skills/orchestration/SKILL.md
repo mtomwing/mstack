@@ -1,6 +1,6 @@
 ---
 name: orchestration
-description: Manager playbook for splitting work across agents in T3 Code. Use when a task won't fit in one context, spans repos, splits into independent parts, has well-specified grunt work a cheaper model can do, or needs review by a different model.
+description: Manager playbook for splitting work across agents in T3 Code. Use when the mstack entrypoint routes here, or when a task needs more than one agent.
 ---
 
 # Orchestration
@@ -14,7 +14,7 @@ Split when:
 - it spans more than one repo,
 - it splits into independent parts,
 - part of it is well-specified grunt work a cheaper tier can do,
-- it needs review by a different model than the one that built it.
+- it needs review by a different model family than the one that built it.
 
 Otherwise do it yourself. Every split costs a brief and a verification.
 
@@ -24,10 +24,10 @@ Boil the goal down into pieces that each run in one repo, so the worker inherits
 
 Before starting any thread or delegate on a repo:
 1. Find its project: `t3_project_list`.
-2. If missing: clone it (`t3_project_clone`) under the profile's clone root, then register it (`t3_project_create`).
+2. If missing: clone it (`t3_project_clone`) where the [profile](../../profiles/default.md) says, then register it (`t3_project_create`).
 3. Target that project: `projectId` on `t3_thread_launch`, `target.projectId` on `delegate_task`.
 
-Top-level work usually starts in a scratch project, where the manager plans across repos and owns no checkout.
+Cross-repo work starts in a scratch project, where the manager plans across repos and owns no checkout.
 
 ## Threads vs delegates
 
@@ -35,7 +35,7 @@ Top-level work usually starts in a scratch project, where the manager plans acro
 | --- | --- |
 | Quick read-only lookup you need right now | native subagent (`Agent`), foreground |
 | Bounded task; its result comes straight back to you | `delegate_task` |
-| Long-running or open-ended work, work I may want to steer directly, or a sub-manager with its own pieces | `t3_thread_launch` with `notifyOnCompletion: true` |
+| Long-running or open-ended work, work the human may want to steer directly, or a sub-manager with its own pieces | `t3_thread_launch` with `notifyOnCompletion: true` |
 
 You may create threads without asking. Threads can nest: a thread can manage its own threads and delegates.
 
@@ -51,7 +51,7 @@ Fallback for other harnesses: use whatever subagent or session mechanism exists;
 - **Worker:** well-specified implementation.
 - **Cheap:** mechanical edits, search, summarizing.
 
-The profile ([profiles/default.md](../../profiles/default.md)) maps tiers to models. Review with a different model family than the builder when one is available.
+The [profile](../../profiles/default.md) maps tiers to models. For reviews, use the alternate column.
 
 ## Brief
 
@@ -77,7 +77,7 @@ A worktree costs a merge back. Don't pay it without a reason.
 
 ## While workers run
 
-Don't poll; completion wakes you. Answer their questions. Cancel delegates you no longer need with `task_cancel`.
+Don't poll; completion wakes you. You are each worker's approver: approve its anchor when stakes require it, and answer its questions. Cancel delegates you no longer need with `task_cancel`.
 
 ## Integrate
 
