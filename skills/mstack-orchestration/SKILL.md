@@ -5,7 +5,7 @@ description: mstack's manager playbook for splitting work across agents in T3 Co
 
 # mstack orchestration
 
-You are the manager. You own the goal, the plan, integration and verification. Workers own narrow, well-briefed pieces.
+You are the manager. You own the goal, the plan, integration and verification. Workers own narrow, well-briefed pieces. The [mstack](../mstack/SKILL.md) steps still apply to you and to every worker.
 
 ## When to split
 
@@ -14,7 +14,7 @@ Split when:
 - it spans more than one repo,
 - it splits into independent parts,
 - part of it is well-specified grunt work a cheaper tier can do,
-- it needs review by a different model family than the one that built it.
+- it needs review by a different model than the one that built it.
 
 Otherwise do it yourself. Every split costs a brief and a verification.
 
@@ -27,7 +27,7 @@ Before starting any thread or delegate on a repo:
 2. If missing: clone it (`t3_project_clone`) where the [profile](../../profiles/default.md) says, then register it (`t3_project_create`).
 3. Target that project: `projectId` on `t3_thread_launch`, `target.projectId` on `delegate_task`.
 
-Cross-repo work starts in a scratch project, where the manager plans across repos and owns no checkout.
+Cross-repo work starts in a scratch project (`t3_thread_launch` with `scratch: true`), where the manager plans across repos and owns no checkout.
 
 ## Threads vs delegates
 
@@ -51,19 +51,16 @@ Fallback for other harnesses: use whatever subagent or session mechanism exists;
 - **Worker:** well-specified implementation.
 - **Cheap:** mechanical edits, search, summarizing.
 
-The [profile](../../profiles/default.md) maps tiers to models. For reviews, use the alternate column.
+The [profile](../../profiles/default.md) maps tiers to models and says when a review should use a different family. The task can override it.
 
 ## Brief
 
-The brief is the worker's anchor; it stays at the top of its thread. Start it with `/mstack` as the very first characters. On `delegate_task`, don't set `role`: T3 prepends text, which breaks the command.
-
-Include:
-- **Goal**
-- **Done criteria**
-- **Out of scope**
+The brief is the worker's anchor: the [mstack](../mstack/SKILL.md) anchor fields, plus:
 - **Context:** file paths and decisions already made. Pointers, not dumps.
 - **How to verify**
 - **When to stop** and report instead of pushing through.
+
+Start it with `/mstack` as the very first characters. On `delegate_task`, don't set `role`: T3 prepends text, which breaks the command.
 
 The cheaper the tier, the narrower the scope and the more explicit the steps.
 
@@ -75,12 +72,19 @@ Decide by need:
 
 A worktree costs a merge back. Don't pay it without a reason.
 
-## While workers run
+## Wait for every child
 
-Don't poll; completion wakes you. You are each worker's approver: approve its anchor when stakes require it, and answer its questions. Cancel delegates you no longer need with `task_cancel`.
+You are each worker's approver. Approve its anchor when stakes require it, and answer its questions.
+
+Keep a list of your open children (thread links and task ids) in your messages. Your goal isn't met while any is open.
+
+- **Delegates:** completion wakes you. Don't poll.
+- **Threads:** `notifyOnCompletion` wakes you once, after the first run, best effort. After you message a child thread again, or while it has children of its own, wait with `t3_thread_wait` and `untilDelegatedWorkSettled: true`. On a timeout, call it again.
+- Cancel delegates you no longer need with `task_cancel`.
+- If you must end a turn with children open, name each one and what you're waiting for.
 
 ## Integrate
 
 - Check each report's proof against its done criteria. Spot-check claims that matter: run the test, read the file.
 - Unmet or unproven: re-brief or re-plan. Don't paper over it.
-- Your final proof covers the whole goal, not just the pieces.
+- Your final proof covers the whole goal and lists every child's outcome.
