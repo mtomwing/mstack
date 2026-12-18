@@ -33,6 +33,14 @@ Most agentic workflows are pre-AI workflows with agents bolted on. mstack keeps 
 
 The details live in the skills that enforce them, not here.
 
+## Measures
+
+Tracked from transcripts and git. Details live in the self-improvement skill.
+
+- **Failure modes:** false-done rate, unproven claims, drift corrections, strong-tier token share, context summarizations per task
+- **Friction:** unplanned interventions, checkpoint yield, my messages per task
+- **mstack itself:** manual skill invocations besides `/mstack`, entrypoint size, report length
+
 ## How it fits together
 
 - **One entrypoint.** I start large work with `/mstack`. It loads these principles and routes to every other skill, so I never invoke those myself. Managers seed it into every delegate.
