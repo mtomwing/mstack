@@ -29,6 +29,7 @@ Use the stakes level from your instructions or profile. If none is set:
 | Situation | Skill |
 | --- | --- |
 | Small task, fits in one context | none; do it |
+| Won't fit one context, spans repos, splits into independent parts, has grunt work for a cheaper model, or needs a different-model review | [orchestration](../orchestration/SKILL.md) |
 
 ## 4. Prove done
 
