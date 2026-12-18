@@ -1,0 +1,52 @@
+# mstack
+
+My stack for agentic engineering. Built for me; take ideas, don't adopt wholesale.
+
+Most agentic workflows are pre-AI workflows with agents bolted on. mstack keeps only what earns its place under one of three themes.
+
+## Themes
+
+**1. Contain agent failure modes.** Compensate for what agents are bad at.
+- Anchor the goal outside the context window
+- Route work to the right model tier automatically
+- Cheaper model, more specific brief
+- Review with a different model than the builder
+- Simplest thing that works
+- Step back instead of pushing through
+- Verify before building on it
+- Write plainly, say it once
+- Context is a budget
+
+**2. Intentional friction.** Checkpoints I choose so I can still understand and steer the work.
+- Every checkpoint names what it protects
+- Friction scales with stakes
+- Review intent before work, proof after
+- Irreversible and outward-facing actions are gated
+- Checkpoints can move to agents; my understanding can't
+- Workplace process is a profile, not a principle
+
+**3. Engineering principles.** How software gets built. *(Seed list.)*
+- Deep modules, lean interfaces
+- Short feedback loops
+- Code an agent can reason about locally
+- Delete over add
+
+The details live in the skills that enforce them, not here.
+
+## How it fits together
+
+- **One entrypoint.** A small skill loads these principles and routes to the right skill, so I never have to remember to invoke anything.
+- **Orchestration.** A manager agent delegates downward to split context and cost, not to mirror an org chart.
+- **Self-improvement.** A skill mines agent transcripts and proposes changes to mstack for my review.
+- **Profiles.** Stakes, friction, model tiers and workplace rules live in a profile or the agent's instructions, never in project repos.
+- **T3 Code first.** Skills name T3 tools directly, with a generic fallback where cheap.
+
+```
+skills/     # entrypoint + skills
+profiles/   # per-environment overlays
+personas/   # root AGENTS.md files per agent role (later)
+```
+
+## Public repo
+
+No private details of my setup: employers, internal tools, hosts, credentials, personal data.
