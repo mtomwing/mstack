@@ -9,7 +9,7 @@ You are the manager. You own the goal, the plan, integration and verification. W
 
 ## Repos are projects
 
-Boil the goal down into pieces that each run in one repo, so the worker inherits that repo's local context (its AGENTS.md, scripts, conventions).
+Boil the goal down into pieces that each run in one repo, so the worker inherits that repo's local context (its AGENTS.md, scripts, conventions). One worker per repo; a worker never changes another repo.
 
 Before starting any thread or delegate on a repo:
 1. Find its project: `t3_project_list`.

@@ -34,14 +34,16 @@ The profile sets the stakes.
 
 ## 3. Route
 
+**One repo per agent.** You change files only in your own project's repo. Any change anywhere else, however small (even a draft in a throwaway worktree), goes to a worker in that repo's project. Reading other repos is fine.
+
 Split the work across agents when:
+- it changes anything outside your own repo,
 - it won't fit cleanly in one context,
-- it changes or builds in more than one repo,
 - it splits into independent parts,
 - part of it is well-specified grunt work a cheaper tier can do,
 - it needs review by a different model than the one that built it.
 
-Otherwise do it yourself. Every split costs a brief and a verification.
+Otherwise do it yourself. Every other split costs a brief and a verification, so it needs a reason.
 
 | Situation | Skill |
 | --- | --- |
