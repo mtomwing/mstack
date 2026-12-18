@@ -50,6 +50,8 @@ Otherwise do it yourself. Every split costs a brief and a verification.
 
 Read mstack-orchestration before you start any thread or delegate, even when the task tells you to start one.
 
+Find any repo through its T3 project (`t3_project_list`, its `workspaceRoot`), even when you'll work on it yourself.
+
 ## 4. Prove done
 
 End your final message with the proof. Map each done criterion to evidence: a command and its output, a test, a screenshot. Report unmet criteria plainly. No claim without evidence.
