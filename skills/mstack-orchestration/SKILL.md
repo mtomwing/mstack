@@ -14,7 +14,7 @@ Boil the goal down into pieces that each run in one repo, so the worker inherits
 Before starting any thread or delegate on a repo:
 1. Find its project: `t3_project_list`.
 2. If missing: clone it (`t3_project_clone`) where the [profile](../../profiles/default.md) says, then register it (`t3_project_create`).
-3. Target that project: `projectId` on `t3_thread_launch`, `target.projectId` on `delegate_task`.
+3. Start the worker there with `t3_thread_launch` and `projectId`. `delegate_task` only runs in your own project.
 
 Cross-repo work starts in a scratch project (`t3_thread_launch` with `scratch: true`), where the manager plans across repos and owns no checkout.
 
@@ -23,7 +23,7 @@ Cross-repo work starts in a scratch project (`t3_thread_launch` with `scratch: t
 | Piece | Use |
 | --- | --- |
 | Quick read-only lookup you need right now | native subagent (`Agent`), foreground |
-| Bounded task; its result comes straight back to you | `delegate_task` |
+| Bounded task in your own project; its result comes straight back to you | `delegate_task` |
 | Long-running or open-ended work, work the human may want to steer directly, or a sub-manager with its own pieces | `t3_thread_launch` |
 
 You may create threads without asking. Threads can nest: a thread can manage its own threads and delegates.
