@@ -35,7 +35,7 @@ Cross-repo work starts in a scratch project (`t3_thread_launch` with `scratch: t
 | --- | --- |
 | Quick read-only lookup you need right now | native subagent (`Agent`), foreground |
 | Bounded task; its result comes straight back to you | `delegate_task` |
-| Long-running or open-ended work, work the human may want to steer directly, or a sub-manager with its own pieces | `t3_thread_launch` with `notifyOnCompletion: true` |
+| Long-running or open-ended work, work the human may want to steer directly, or a sub-manager with its own pieces | `t3_thread_launch` |
 
 You may create threads without asking. Threads can nest: a thread can manage its own threads and delegates.
 
@@ -79,7 +79,10 @@ You are each worker's approver. Approve its anchor when stakes require it, and a
 Keep a list of your open children (thread links and task ids) in your messages. Your goal isn't met while any is open.
 
 - **Delegates:** completion wakes you. Don't poll.
-- **Threads:** `notifyOnCompletion` wakes you once, after the first run, best effort. After you message a child thread again, or while it has children of its own, wait with `t3_thread_wait` and `untilDelegatedWorkSettled: true`. On a timeout, call it again.
+- **Threads:** pick one way to hear back per run, never both:
+  - Waiting in this turn: `t3_thread_wait` with `untilDelegatedWorkSettled: true`, called again on timeout. Don't set `notifyOnCompletion`.
+  - Ending your turn: set `notifyOnCompletion: true` at launch, and don't wait. It fires once, after the first run, best effort.
+  - Follow-ups to a child thread: always wait in this turn; `notifyOnCompletion` doesn't cover them.
 - Cancel delegates you no longer need with `task_cancel`.
 - If you must end a turn with children open, name each one and what you're waiting for.
 
