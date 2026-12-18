@@ -2,6 +2,8 @@
 
 Conventions for agents working on mstack. Read [README.md](README.md) first.
 
+This repo uses mstack on itself: invoke the `mstack` skill ([skills/mstack/SKILL.md](skills/mstack/SKILL.md)) at the start of every task.
+
 ## Changes
 
 - Every change serves one of the three themes. If you can't name which, don't make it.
