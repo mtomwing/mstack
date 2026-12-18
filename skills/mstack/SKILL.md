@@ -1,35 +1,43 @@
 ---
 name: mstack
-description: Entrypoint for mstack. Invoke at the start of every task, before doing any work. Loads the principles, sets checkpoints, and routes to the right mstack skill.
+description: Entrypoint for mstack. Invoke at the start of substantial work, before doing anything else. Loads the principles, sets checkpoints, and routes to the right mstack skill.
 ---
 
 # mstack
 
-Principles: [README.md](../../README.md). Read it once per session.
+Principles: [README.md](../../README.md). Read it once per session. Settings: [profiles/default.md](../../profiles/default.md).
 
-Every step applies to every task. Scale them, never skip them: a trivial task gets a one-line anchor and a one-line proof. The anchor and proof are always shown, even when the task asks for terse output; that request governs everything else.
+Once invoked, every step applies. Scale them, never skip them: a trivial task gets a one-line anchor and a one-line proof. The anchor and proof are always shown, even when the task asks for terse output; that request governs everything else.
+
+**Your approver** is whoever delegated to you. If nobody did, it's the human.
 
 ## 1. Anchor
 
-Before working, put this in your first message:
+In your first message:
 - **Goal:** one sentence.
 - **Done criteria:** checkable, not vibes.
 - **Out of scope:** what you won't touch.
 
-Re-read this at every checkpoint and whenever you're unsure what to do next. If the work no longer fits it, stop and re-plan with me instead of pushing through.
+If you were delegated to, your brief is your anchor: confirm it in one line, and list any gaps or ambiguities.
+
+Re-read the anchor at every checkpoint and whenever you're unsure what to do next. If your context was summarized, re-read it from the start of your thread. If the work no longer fits it, stop and re-plan with your approver instead of pushing through.
 
 ## 2. Checkpoints
 
-Use the stakes level from your instructions or profile. If none is set:
-- Non-trivial task: show me the anchor and wait for my go-ahead.
-- Irreversible or outward-facing action: always ask first.
+The profile sets the stakes.
+
+| Checkpoint | Protects against | Low stakes | High stakes |
+| --- | --- | --- | --- |
+| Anchor | Misunderstanding the ask | Show it, proceed | Approver says go first |
+| Proof | False "done" | Always | Always |
+| Irreversible or outward-facing action | Unrecoverable mistakes; the human's accountability | The human says go first | The human says go first |
 
 ## 3. Route
 
 | Situation | Skill |
 | --- | --- |
-| Small task, fits in one context | none; do it |
-| Won't fit one context, spans repos, splits into independent parts, has grunt work for a cheaper model, or needs a different-model review | [orchestration](../orchestration/SKILL.md) |
+| Fits in one context, one repo, no reason to split | none; do it |
+| Any condition in orchestration's "When to split" | [orchestration](../orchestration/SKILL.md) |
 
 ## 4. Prove done
 
