@@ -34,10 +34,19 @@ The profile sets the stakes.
 
 ## 3. Route
 
+Split the work across agents when:
+- it won't fit cleanly in one context,
+- it changes or builds in more than one repo,
+- it splits into independent parts,
+- part of it is well-specified grunt work a cheaper tier can do,
+- it needs review by a different model than the one that built it.
+
+Otherwise do it yourself. Every split costs a brief and a verification.
+
 | Situation | Skill |
 | --- | --- |
-| Fits in one context, one repo, no reason to split | none; do it |
-| Any condition in mstack-orchestration's "When to split", or you're about to start any thread or delegate | [mstack-orchestration](../mstack-orchestration/SKILL.md) |
+| No reason to split | none; do it |
+| A reason to split, or you're about to start any thread or delegate | [mstack-orchestration](../mstack-orchestration/SKILL.md) |
 
 Read mstack-orchestration before you start any thread or delegate, even when the task tells you to start one.
 

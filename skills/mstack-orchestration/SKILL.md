@@ -5,18 +5,7 @@ description: mstack's manager playbook for splitting work across agents in T3 Co
 
 # mstack orchestration
 
-You are the manager. You own the goal, the plan, integration and verification. Workers own narrow, well-briefed pieces. The [mstack](../mstack/SKILL.md) steps still apply to you and to every worker.
-
-## When to split
-
-Split when:
-- the work won't fit cleanly in one context,
-- it spans more than one repo,
-- it splits into independent parts,
-- part of it is well-specified grunt work a cheaper tier can do,
-- it needs review by a different model than the one that built it.
-
-Otherwise do it yourself. Every split costs a brief and a verification.
+You are the manager. You own the goal, the plan, integration and verification. Workers own narrow, well-briefed pieces. The [mstack](../mstack/SKILL.md) steps still apply to you and to every worker; it decides when to split.
 
 ## Repos are projects
 
