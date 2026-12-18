@@ -5,7 +5,7 @@ description: Entrypoint for mstack. Invoke at the start of substantial work, bef
 
 # mstack
 
-Principles: [README.md](../../README.md). Read it once per session. Settings: [profiles/default.md](../../profiles/default.md).
+Principles: [README.md](../../README.md). Read it once per session. Settings: [profiles/default.md](../../profiles/default.md). These links are relative to this skill's real directory; if it's a symlink, resolve it first (`readlink -f`).
 
 Once invoked, every step applies. Scale them, never skip them: a trivial task gets a one-line anchor and a one-line proof. The anchor and proof are always shown, even when the task asks for terse output; that request governs everything else.
 
