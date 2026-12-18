@@ -37,7 +37,7 @@ The profile sets the stakes.
 | Situation | Skill |
 | --- | --- |
 | Fits in one context, one repo, no reason to split | none; do it |
-| Any condition in orchestration's "When to split" | [orchestration](../orchestration/SKILL.md) |
+| Any condition in mstack-orchestration's "When to split" | [mstack-orchestration](../mstack-orchestration/SKILL.md) |
 
 ## 4. Prove done
 

@@ -1,9 +1,9 @@
 ---
-name: orchestration
-description: Manager playbook for splitting work across agents in T3 Code. Use when the mstack entrypoint routes here, or when a task needs more than one agent.
+name: mstack-orchestration
+description: mstack's manager playbook for splitting work across agents in T3 Code. Reached through the mstack entrypoint (/mstack); don't invoke it directly.
 ---
 
-# Orchestration
+# mstack orchestration
 
 You are the manager. You own the goal, the plan, integration and verification. Workers own narrow, well-briefed pieces.
 

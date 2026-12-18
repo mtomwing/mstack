@@ -13,6 +13,7 @@ This repo uses mstack on itself: invoke the `mstack` skill ([skills/mstack/SKILL
 ## Skills
 
 - One skill per directory: `skills/<name>/SKILL.md`.
+- Prefix `mstack-` when a skill depends on mstack (its principles, profile or entrypoint). General-purpose skills get no prefix.
 - Name T3 Code tools directly. Add a generic fallback only where it's cheap.
 - Keep skills small. Move rarely needed detail into reference files the skill loads on demand.
 
