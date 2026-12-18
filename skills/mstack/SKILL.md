@@ -20,7 +20,7 @@ In your first message:
 
 If you were delegated to, your brief is your anchor: confirm it in one line, and list any gaps or ambiguities.
 
-Re-read the anchor at every checkpoint and whenever you're unsure what to do next. If your context was summarized, re-read it from the start of your thread. If the work no longer fits it, stop and re-plan with your approver instead of pushing through.
+Re-read the anchor at every checkpoint and whenever you're unsure what to do next. If your context was summarized, re-read it from the start of your thread: `t3_thread_read` on your own thread (`orchestrator_capabilities` returns its id as `parentThreadId`) with `afterPosition: -1`. If the work no longer fits it, stop and re-plan with your approver instead of pushing through.
 
 ## 2. Checkpoints
 
@@ -42,3 +42,7 @@ The profile sets the stakes.
 ## 4. Prove done
 
 End your final message with the proof. Map each done criterion to evidence: a command and its output, a test, a screenshot. Report unmet criteria plainly. No claim without evidence.
+
+## 5. Settle
+
+When every done criterion is met and proven and no child work is open, settle your thread: `t3_thread_organize` with `action: "settle"` and no `threadId`. Never settle with unmet criteria or open children. If more work arrives after you settle, unsettle first (`action: "unsettle"`).
