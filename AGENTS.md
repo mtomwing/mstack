@@ -2,7 +2,7 @@
 
 Conventions for agents working on mstack. Read [README.md](README.md) first.
 
-This repo uses mstack on itself: invoke the `mstack` skill ([skills/mstack/SKILL.md](skills/mstack/SKILL.md)) at the start of every task.
+This repo uses mstack on itself: invoke the `mstack` skill ([skills/mstack/SKILL.md](skills/mstack/SKILL.md)) at the start of every task. Skills load from a global install that links `~/.claude/skills/<name>` and `~/.agents/skills/<name>` to `skills/<name>` here.
 
 ## Changes
 
