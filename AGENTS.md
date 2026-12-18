@@ -1,0 +1,30 @@
+# AGENTS.md
+
+Conventions for agents working on mstack. Read [README.md](README.md) first.
+
+## Changes
+
+- Every change serves one of the three themes. If you can't name which, don't make it.
+- Don't add, remove or reword a principle in README.md without my explicit approval. Propose it instead.
+- DRY: a principle's detail lives in the one skill that enforces it. README.md keeps headlines only.
+
+## Skills
+
+- One skill per directory: `skills/<name>/SKILL.md`.
+- Name T3 Code tools directly. Add a generic fallback only where it's cheap.
+- Keep skills small. Move rarely needed detail into reference files the skill loads on demand.
+
+## Writing
+
+- Plain and short. No filler, hedging, restating or cheerleading.
+- Say it once. Link to the source instead of repeating it.
+
+## Git
+
+- Conventional commits (`feat:`, `fix:`, `docs:`, `refactor:`, `chore:`).
+- Atomic: one logical change per commit.
+- Commit directly to `main` while the core is in flux. No branches or PRs.
+
+## Public repo
+
+Never commit private details: employers, internal tools, hostnames, credentials, personal data, or anything copied from transcripts without scrubbing.
