@@ -7,9 +7,11 @@ description: Entrypoint for mstack. Invoke at the start of every task, before do
 
 Principles: [README.md](../../README.md). Read it once per session.
 
+Every step applies to every task. Scale them, never skip them: a trivial task gets a one-line anchor and a one-line proof. The anchor and proof are always shown, even when the task asks for terse output; that request governs everything else.
+
 ## 1. Anchor
 
-Before working, write down:
+Before working, put this in your first message:
 - **Goal:** one sentence.
 - **Done criteria:** checkable, not vibes.
 - **Out of scope:** what you won't touch.
@@ -30,4 +32,4 @@ Use the stakes level from your instructions or profile. If none is set:
 
 ## 4. Prove done
 
-Map each done criterion to evidence: a command and its output, a test, a screenshot. Report unmet criteria plainly. No claim without evidence.
+End your final message with the proof. Map each done criterion to evidence: a command and its output, a test, a screenshot. Report unmet criteria plainly. No claim without evidence.
