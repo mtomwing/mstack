@@ -67,4 +67,4 @@ End your final message with the proof. Map each done criterion to evidence: a co
 
 ## 5. Settle
 
-When every done criterion is met and proven and no child work is open, settle your thread: `t3_thread_organize` with `action: "settle"` and no `threadId`. Never settle with unmet criteria or with any child thread unsettled. If more work arrives after you settle, unsettle first (`action: "unsettle"`).
+Never settle your own thread. Settling means someone else accepted your proof: your parent settles your thread ([delegation](delegation.md#integrate)), and I settle root threads.

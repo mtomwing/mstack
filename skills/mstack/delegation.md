@@ -80,4 +80,4 @@ Keep a list of your open children (links and task ids) in your messages. Your go
 - A report is context, not proof. Check its proof against its done criteria. Spot-check claims that matter: run the test, read the file.
 - Unmet or unproven: re-plan, or brief a fresh child with the original brief, the prior report and its branch. Resume the old child only when it holds state that's costly to move (uncommitted work, a running process). Don't paper over it.
 - Your final proof covers your whole goal and lists every child's outcome with its link.
-- Settle each child thread once you accept its result (`t3_thread_organize`, `action: "settle"`, its `threadId`). Then settle your own.
+- Settle each child thread once you accept its result (`t3_thread_organize`, `action: "settle"`, its `threadId`). Never settle one with unmet criteria. If you send it more work, unsettle it first (`action: "unsettle"`).
