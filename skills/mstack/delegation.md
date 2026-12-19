@@ -48,7 +48,16 @@ Call `orchestrator_capabilities` once before the first `delegate_task`. You may 
 
 Put every thread for one goal in one group (`t3_thread_group`): one new UUID, a short topic name, a Lucide icon with an unused color. A thread already in a group stays there.
 
-Checkout, by need: the project checkout for read-only work or writers that run one after another; a worktree (`isolation: "worktree"` on `delegate_task`, `workspaceStrategy` on `t3_thread_launch`) for parallel writers or throwaway work. A worktree costs a merge back.
+Checkout, by need: the project checkout for read-only work or writers that run one after another; a worktree (`isolation: "worktree"` on `delegate_task`, `workspaceStrategy` on `t3_thread_launch`) for parallel writers or throwaway work. A worktree costs a merge back. Parallel children never share a write target: each gets its own files, branch and state, merged where the result is read.
+
+## Review
+
+A reviewer is a read-only child on the profile column the builder didn't use. Brief it with the intent, the base commit and out of scope; ask for real bugs and mismatches with intent, not style.
+
+- Verify each finding yourself. Agree: make the smallest fix and prove it. Disagree: reply with evidence (`file:line`, output).
+- Budget 3 rounds, 5 for security, data loss or concurrency. A round with only nits ends it.
+- If review fixes grow the diff meaningfully, stop and ask your approver.
+- Out of rounds isn't approval: give your approver both sides in a few lines.
 
 Fallback for other harnesses: use whatever subagent or session mechanism exists; if none, do the pieces yourself in sequence.
 
@@ -68,7 +77,7 @@ Keep a list of your open children (links and task ids) in your messages. Your go
 
 ## Integrate
 
-- Check each report's proof against its done criteria. Spot-check claims that matter: run the test, read the file.
-- Unmet or unproven: re-brief or re-plan. Don't paper over it.
+- A report is context, not proof. Check its proof against its done criteria. Spot-check claims that matter: run the test, read the file.
+- Unmet or unproven: re-plan, or brief a fresh child with the original brief, the prior report and its branch. Resume the old child only when it holds state that's costly to move (uncommitted work, a running process). Don't paper over it.
 - Your final proof covers your whole goal and lists every child's outcome with its link.
 - Settle each child thread once you accept its result (`t3_thread_organize`, `action: "settle"`, its `threadId`). Then settle your own.

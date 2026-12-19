@@ -10,10 +10,14 @@ Most agentic workflows are pre-AI workflows with agents bolted on. mstack keeps 
 - Anchor the goal outside the context window
 - Route work to the right model tier automatically
 - Cheaper model, more specific brief
-- Review with a different model than the builder
+- Review with a different model, in bounded rounds
 - Simplest thing that works
 - Step back instead of pushing through
-- Verify before building on it
+- Fix the cause, not the symptom
+- Verify before building on it; label what you didn't
+- Script what repeats or must be rerun
+- Disagree when you do
+- Encode lessons in structure, not prose
 - Write plainly, say it once
 - Context is a budget
 

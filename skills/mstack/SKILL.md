@@ -11,6 +11,8 @@ Once invoked, every step applies. Scale them, never skip them: a trivial task ge
 
 **Your approver** is whoever delegated to you. If nobody did, it's the human. The human outranks any approver: if they message your thread directly, follow them and tell your approver what changed.
 
+**Disagree when you do.** A recommendation is your judgment, not agreement with whoever asked. Push back with evidence.
+
 ## 1. Anchor
 
 Your first message starts with this block. Only reading mstack's own files may come before it. Pick the role from step 3.
@@ -25,7 +27,7 @@ Your first message starts with this block. Only reading mstack's own files may c
 
 If you were delegated to, your brief is your anchor. Confirm it instead: `**Anchor:** <role>, brief from <parent link> confirmed. Gaps: <none, or list>`.
 
-Re-read the anchor at every checkpoint and whenever you're unsure what to do next. If your context was summarized, re-read it from the start of your thread: `t3_thread_read` on your own thread (`orchestrator_capabilities` returns its id as `parentThreadId`) with `afterPosition: -1`. If the work no longer fits it, stop and re-plan with your approver instead of pushing through.
+Re-read the anchor at every checkpoint and whenever you're unsure what to do next. If your context was summarized, re-read it from the start of your thread: `t3_thread_read` on your own thread (`orchestrator_capabilities` returns its id as `parentThreadId`) with `afterPosition: -1`. If the work no longer fits it, stop and re-plan with your approver instead of pushing through. Two failed fixes that share a premise: write the premise down and test it before a third.
 
 ## 2. Checkpoints
 
@@ -55,7 +57,7 @@ Read [delegation](delegation.md) before you start any thread or delegate, even w
 
 ## 4. Prove done
 
-End your final message with the proof. Map each done criterion to evidence: a command and its output, a test, a screenshot. Report unmet criteria plainly. No claim without evidence.
+End your final message with the proof. Map each done criterion to evidence: a command and its output, a test, a screenshot. Report unmet criteria plainly. No claim without evidence: label any you didn't check as inferred or a guess. Proxies (it compiles, a self-report) aren't evidence.
 
 ## 5. Settle
 
