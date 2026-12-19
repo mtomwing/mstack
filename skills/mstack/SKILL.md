@@ -25,6 +25,8 @@ Your first message starts with this block. Only reading mstack's own files may c
 - Out of scope: what you won't touch
 ```
 
+Can't fill the goal or done criteria yet, or the work needs a breakdown first? Plan with [mstack-plan](../mstack-plan/SKILL.md); its hand-off is your anchor.
+
 If you were delegated to, your brief is your anchor. Confirm it instead: `**Anchor:** <role>, brief from <parent link> confirmed. Gaps: <none, or list>`.
 
 Re-read the anchor at every checkpoint and whenever you're unsure what to do next. If your context was summarized, re-read it from the start of your thread: `t3_thread_read` on your own thread (`orchestrator_capabilities` returns its id as `parentThreadId`) with `afterPosition: -1`. If the work no longer fits it, stop and re-plan with your approver instead of pushing through. Two failed fixes that share a premise: write the premise down and test it before a third.
