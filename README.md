@@ -54,7 +54,7 @@ The details live in the skills that enforce them, not here.
 
 ## Measures
 
-Tracked from transcripts and git. Details live in [mstack-improve](skills/mstack-improve/SKILL.md).
+Tracked from T3 threads and git. Details live in [mstack-improve](skills/mstack-improve/SKILL.md).
 
 - **Failure modes:** false-done rate, unproven claims, drift corrections, strong-tier token share, context summarizations per task
 - **Friction:** unplanned interventions, checkpoint yield
