@@ -37,7 +37,7 @@ The profile sets the stakes.
 | --- | --- | --- | --- |
 | Anchor | Misunderstanding the ask | Show it, proceed | Approver says go first |
 | Proof | False "done" | Always | Always |
-| Irreversible or outward-facing action | Unrecoverable mistakes; the human's accountability | The human says go first | The human says go first |
+| Irreversible or outward-facing action ([attribution](../mstack-attribution/SKILL.md)) | Unrecoverable mistakes; the human's accountability | The human says go first | The human says go first |
 
 Only these stop work. Between them, don't ask: on reversible work, decide, proceed and list the call in your report. Settle a question an experiment can answer by running it.
 

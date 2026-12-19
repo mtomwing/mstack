@@ -21,3 +21,7 @@ Reviews: prefer the column the builder didn't use. Same-family review is fine wh
 ## Repos
 
 Clone `<repo>` to `~/dev/<repo>`.
+
+## Attribution
+
+Defaults from [mstack-attribution](../skills/mstack-attribution/SKILL.md). List per-surface overrides here.
