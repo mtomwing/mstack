@@ -33,9 +33,14 @@ Most agentic workflows are pre-AI workflows with agents bolted on. mstack keeps 
 - Workplace process is a profile, not a principle
 
 **3. Engineering principles.** How software gets built. *(Seed list.)*
+- Data shape first
 - Deep modules, lean interfaces
+- Parse at the boundary, trust types inside
 - Short feedback loops
 - Code an agent can reason about locally
+- Test behavior, not implementation
+- Operations converge when rerun
+- Redesign when an assumption changes; don't bolt on
 - Delete over add
 
 The details live in the skills that enforce them, not here.
