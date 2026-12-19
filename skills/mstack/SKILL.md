@@ -59,6 +59,8 @@ Pick your role, read its skill, and work as it:
 | Changes one repo and needs a plan | [mstack-lead](../mstack-lead/SKILL.md); in that repo's project |
 | One precise change: files, steps and a verify command are known | [mstack-worker](../mstack-worker/SKILL.md); in that repo's project |
 
+Asked to improve mstack itself: work as a lead in the mstack repo and follow [mstack-improve](../mstack-improve/SKILL.md).
+
 Not in the right project for your role? Don't start the work here: launch the role in the right project ([delegation](delegation.md#where-children-run)) and act as its approver.
 
 Read [delegation](delegation.md) before you start any thread or delegate, even when the task tells you to start one.
