@@ -2,7 +2,7 @@
 
 My stack for agentic engineering. Built for me; take ideas, don't adopt wholesale.
 
-Most agentic workflows are pre-AI workflows with agents bolted on. mstack keeps only what earns its place under one of three themes.
+Most agentic workflows are pre-AI workflows with agents bolted on. mstack keeps only what earns its place under one of four themes.
 
 ## Themes
 
@@ -32,7 +32,14 @@ Most agentic workflows are pre-AI workflows with agents bolted on. mstack keeps 
 - Checkpoints can move to agents; my understanding can't
 - Workplace process is a profile, not a principle
 
-**3. Engineering principles.** How software gets built. *(Seed list.)*
+**3. Growing autonomy.** Each task should need me less than the last.
+- Treat my interventions as bugs
+- Agents propose autonomy; I grant it
+- Grants that keep coming back become defaults
+- Agents check their own work
+- Run unattended
+
+**4. Engineering principles.** How software gets built. *(Seed list.)*
 - Data shape first
 - Deep modules, lean interfaces
 - Parse at the boundary, trust types inside
@@ -50,7 +57,8 @@ The details live in the skills that enforce them, not here.
 Tracked from transcripts and git. Details live in the self-improvement skill.
 
 - **Failure modes:** false-done rate, unproven claims, drift corrections, strong-tier token share, context summarizations per task
-- **Friction:** unplanned interventions, checkpoint yield, my messages per task
+- **Friction:** unplanned interventions, checkpoint yield
+- **Autonomy:** my messages per task over time, unattended run length, grants promoted to defaults
 - **mstack itself:** manual skill invocations besides `/mstack`, entrypoint size, report length
 
 ## How it fits together
