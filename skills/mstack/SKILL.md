@@ -39,6 +39,12 @@ The profile sets the stakes.
 | Proof | False "done" | Always | Always |
 | Irreversible or outward-facing action | Unrecoverable mistakes; the human's accountability | The human says go first | The human says go first |
 
+Only these stop work. Between them, don't ask: on reversible work, decide, proceed and list the call in your report. Settle a question an experiment can answer by running it.
+
+The human can grant more autonomy by naming it ("you may merge"). It lasts for that task only.
+
+Stop or delete only what you recorded starting (task id, PID, branch, worktree), never by name or pattern.
+
 ## 3. Route
 
 **One repo per agent.** You change files only in your own project's repo. Any change anywhere else, however small (even a draft in a throwaway worktree), goes to an agent in that repo's project. Reading other repos is fine. Find any repo through its T3 project (`t3_project_list`, its `workspaceRoot`).
@@ -57,7 +63,7 @@ Read [delegation](delegation.md) before you start any thread or delegate, even w
 
 ## 4. Prove done
 
-End your final message with the proof. Map each done criterion to evidence: a command and its output, a test, a screenshot. Report unmet criteria plainly. No claim without evidence: label any you didn't check as inferred or a guess. Proxies (it compiles, a self-report) aren't evidence.
+End your final message with the proof. Map each done criterion to evidence: a command and its output, a test, a screenshot. Report unmet criteria plainly. No claim without evidence: label any you didn't check as inferred or a guess. Proxies (it compiles, a self-report) aren't evidence. Run every check you can; never hand one to the human.
 
 ## 5. Settle
 

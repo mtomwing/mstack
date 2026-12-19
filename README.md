@@ -23,8 +23,11 @@ Most agentic workflows are pre-AI workflows with agents bolted on. mstack keeps 
 
 **2. Intentional friction.** Checkpoints I choose so I can still understand and steer the work.
 - Every checkpoint names what it protects
+- Only planned checkpoints stop work
 - Friction scales with stakes
+- Autonomy widens only by explicit grant
 - Review intent before work, proof after
+- Never hand me a check an agent could run
 - Irreversible and outward-facing actions are gated
 - Checkpoints can move to agents; my understanding can't
 - Workplace process is a profile, not a principle
