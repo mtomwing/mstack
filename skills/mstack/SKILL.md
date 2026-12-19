@@ -63,7 +63,7 @@ Read [delegation](delegation.md) before you start any thread or delegate, even w
 
 ## 4. Prove done
 
-End your final message with the proof. Map each done criterion to evidence: a command and its output, a test, a screenshot. Report unmet criteria plainly. No claim without evidence: label any you didn't check as inferred or a guess. Proxies (it compiles, a self-report) aren't evidence. Run every check you can; never hand one to the human.
+End your final message with the proof. Map each done criterion to evidence: a command and its output, a test, a screenshot. Report unmet criteria plainly. No claim without evidence: label any you didn't check as inferred or a guess. Proxies (it compiles, a self-report) aren't evidence. Run every check you can; never hand one to the human. Add an autonomy note: what made you ask or wait, and what tool, permission or context would have removed it. "None" is a valid answer.
 
 ## 5. Settle
 
