@@ -25,7 +25,7 @@ Your first message starts with this block. Only reading mstack's own files may c
 - Out of scope: what you won't touch
 ```
 
-Can't fill the goal or done criteria yet, or the work needs a breakdown first? Plan with [mstack-plan](../mstack-plan/SKILL.md); its hand-off is your anchor.
+Prompt vague, or the human wants to brainstorm before work starts? Can't fill the goal or done criteria yet, or the work needs a breakdown first? Plan with [mstack-plan](../mstack-plan/SKILL.md); its hand-off is your anchor.
 
 If you were delegated to, your brief is your anchor. Confirm it instead: `**Anchor:** <role>, brief from <parent link> confirmed. Gaps: <none, or list>`.
 
