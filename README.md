@@ -63,8 +63,8 @@ Tracked from T3 threads and git. Details live in [mstack-improve](skills/mstack-
 
 ## How it fits together
 
-- **One entrypoint.** I start large work with `/mstack`. It loads these principles and routes to every other skill, so I never invoke those myself. Managers seed it into every delegate.
-- **Roles.** A director holds the intent across repos, a lead owns one repo's plan, a worker makes one precise change. Roles split context and cost, not rank.
+- **One entrypoint.** I start large work with `/mstack`. It loads these principles and routes to every other skill, so I never invoke those myself. Every brief starts with it.
+- **Delegation.** One repo per agent. Agents delegate only when it pays for the verification it costs; T3 handles the mechanics.
 - **Self-improvement.** A skill mines agent transcripts and proposes changes to mstack for my review.
 - **Profiles.** Stakes, friction, model tiers and workplace rules live in a profile or the agent's instructions, never in project repos.
 - **T3 Code first.** Skills name T3 tools directly, with a generic fallback where cheap.

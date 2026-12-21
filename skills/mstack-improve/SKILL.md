@@ -11,7 +11,7 @@ The source is T3 Code threads, whatever harness or model ran them. Without T3, r
 
 ## 1. Collect
 
-Collecting is mechanical and costs context: give it to a cheap-tier worker ([delegation](../mstack/delegation.md)) with this section as the brief, plus the window (default: the last 14 days) and an absolute output path in your scratch folder.
+Collecting is mechanical and costs context: give it to a cheap-tier child ([delegation](../mstack/delegation.md)) with this section as the brief, plus the window (default: the last 14 days) and an absolute output path in your scratch folder.
 
 1. `t3_thread_list` with `allProjects` and `includeSubagents`. It's ordered by `updatedAt`: page with `cursor` until a whole page was updated before the window. Keep threads created in the window. Skip running threads; yours is one.
 2. For each: `t3_thread_read` with `afterPosition: -1`, `maxCharsPerItem: 400`, paging with `nextPosition` until `hasMore` is false.

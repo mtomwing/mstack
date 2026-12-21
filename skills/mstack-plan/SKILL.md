@@ -36,7 +36,7 @@ The friction that never scales away: the human sees the problem, the done criter
 | 2. Outcome | Checkable done criteria and out of scope. This is the anchor |
 | 3. Shape | Chosen approach, one rejected alternative and why, data shape and interfaces |
 | 4. Risks | Each unknown is resolved by a check you ran, or becomes a spike unit |
-| 5. Breakdown | Units with the brief fields from [delegation](../mstack/delegation.md#briefs), dependencies, parallel or sequential, lead or worker |
+| 5. Breakdown | Units with the brief fields from [delegation](../mstack/delegation.md#briefs), dependencies, parallel or sequential, model tier |
 
 Rules:
 
