@@ -2,18 +2,19 @@
 
 Conventions for agents working on mstack. Read [README.md](README.md) first.
 
-This repo uses mstack on itself: invoke the `mstack` skill ([skills/mstack/SKILL.md](skills/mstack/SKILL.md)) at the start of every task. Skills load from a global install that links `~/.claude/skills/<name>` and `~/.agents/skills/<name>` to `skills/<name>` here.
+This repo uses mstack on itself: invoke the `mstack` skill ([skills/mstack/SKILL.md](skills/mstack/SKILL.md)) before delegating. Skills load from a global install that links `~/.claude/skills/<name>` and `~/.agents/skills/<name>` to `skills/<name>` here.
 
 ## Changes
 
-- Every change serves one of the four themes. If you can't name which, don't make it.
-- Don't add, remove or reword a principle in README.md without my explicit approval. Propose it instead.
-- DRY: a principle's detail lives in the one skill that enforces it. README.md keeps headlines only.
+- Add a skill, rule or principle only after the same failure has shown up twice. Cite both threads or commits in the commit body.
+- Prefer a check or script over prose when one can enforce the rule.
+- Don't add, remove or reword a principle without my explicit approval. Propose it instead.
+- Parts copied from pstack (MIT) get a credit line and are adapted to T3 Code and Claude Code.
 
 ## Skills
 
 - One skill per directory: `skills/<name>/SKILL.md`.
-- Prefix `mstack-` when a skill depends on mstack (its principles, profile or entrypoint). General-purpose skills get no prefix.
+- Prefix `mstack-` when a skill depends on mstack (its profile or entrypoint). General-purpose skills get no prefix.
 - Name T3 Code tools directly. Add a generic fallback only where it's cheap.
 - Keep skills small. Move rarely needed detail into reference files the skill loads on demand.
 
