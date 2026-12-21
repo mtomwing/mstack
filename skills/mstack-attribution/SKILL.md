@@ -25,6 +25,6 @@ One attribution per item. No footers, signatures or second notes.
 
 ## Before posting
 
-- Posting is outward-facing: the human says go first ([checkpoints](../mstack/SKILL.md#2-checkpoints)).
+- Posting is outward-facing: the human says go first.
 - Check the whole text, quotes and attachments for secrets and private details.
 - After posting, confirm a URL came back.
