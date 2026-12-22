@@ -11,6 +11,7 @@ It starts small on purpose. A rule or skill gets in only after the same failure 
 - [`prove-it-works`](skills/prove-it-works/SKILL.md): verify against the real artifact before saying done.
 - [`fix-root-causes`](skills/fix-root-causes/SKILL.md): fix where the system first went wrong, not where it surfaced.
 - [`correct`](skills/correct/SKILL.md): `/correct` turns repeated agent mistakes into checks.
+- [`distill`](skills/distill/SKILL.md): turn a brain dump into a coherent plan without filling in blanks.
 
 Settings such as model tiers live in [profiles/default.md](profiles/default.md), never in project repos.
 
