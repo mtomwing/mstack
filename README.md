@@ -6,7 +6,7 @@ It starts small on purpose. A rule or skill gets in only after the same failure 
 
 ## Skills
 
-- [`mstack`](skills/mstack/SKILL.md): when and how to delegate to other agents.
+- [`mstack`](skills/mstack/SKILL.md): stay inside your own project; when and how to delegate.
 - [`mstack-attribution`](skills/mstack-attribution/SKILL.md): mark agent-written text that leaves the session.
 - [`prove-it-works`](skills/prove-it-works/SKILL.md): verify against the real artifact before saying done.
 - [`fix-root-causes`](skills/fix-root-causes/SKILL.md): fix where the system first went wrong, not where it surfaced.

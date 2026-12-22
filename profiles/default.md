@@ -16,7 +16,7 @@ Reviews: prefer the column the builder didn't use. Same-family review is fine wh
 
 ## Repos
 
-Clone `<repo>` to `~/dev/<repo>`.
+Clone root for new projects: `~/dev/<repo>`. Existing projects stay where they're registered.
 
 ## Attribution
 

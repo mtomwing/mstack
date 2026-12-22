@@ -1,17 +1,25 @@
 ---
 name: mstack
-description: mstack delegation rules. Invoke before starting any subagent, delegate or thread, and at the start of work that might need one.
+description: Stay inside your own project and delegate well. Use before changing any file outside your project's repo, and before starting any subagent, delegate or thread.
 ---
 
 # mstack
 
 Judgment only. T3's own instructions cover the mechanics: which tool, waiting, worktrees, settling. Model tiers and clone paths: [profiles/default.md](../../profiles/default.md). Links are relative to this skill's real directory; resolve the symlink first (`readlink -f`).
 
-## When
+## Stay in your project
+
+Change files only in your own project's repo. Reading other repos is fine. A change anywhere else, however small, goes to a thread in that repo's project:
+
+1. Find the project: `t3_project_list`, matching the repo by its remote (`repositoryIdentity`); by path only when it has no remote.
+2. None? Clone it to the clone root in the profile (`t3_project_clone`), then register it (`t3_project_create`).
+3. Launch a thread there with a brief (below).
+
+Parallel children never share a write target: each gets its own files, branch and state.
+
+## When to delegate
 
 Do the work yourself unless it won't fit in your context, can run in parallel, is specific enough for a cheaper tier, or needs another model's review. Every brief costs a verification.
-
-**One repo per agent.** Change files only in your own project's repo. A change anywhere else, however small, goes to a thread in that repo's project (`t3_project_list`; if missing, clone with `t3_project_clone` where the profile says, then `t3_project_create`). Reading other repos is fine. Parallel children never share a write target: each gets its own files, branch and state.
 
 ## Briefs
 
