@@ -2,7 +2,7 @@
 
 Conventions for agents working on mstack. Read [README.md](README.md) first.
 
-This repo uses mstack on itself: invoke the `mstack` skill ([skills/mstack/SKILL.md](skills/mstack/SKILL.md)) before delegating. Skills load from a global install that links `~/.claude/skills/<name>` and `~/.agents/skills/<name>` to `skills/<name>` here.
+This repo uses mstack on itself: invoke the `mstack-delegate` skill ([skills/mstack-delegate/SKILL.md](skills/mstack-delegate/SKILL.md)) before delegating. Skills load from a global install that links `~/.claude/skills/<name>` and `~/.agents/skills/<name>` to `skills/<name>` here.
 
 ## Changes
 

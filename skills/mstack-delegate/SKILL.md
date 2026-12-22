@@ -1,9 +1,9 @@
 ---
-name: mstack
+name: mstack-delegate
 description: Stay inside your own project and delegate well. Use before changing any file outside your project's repo, and before starting any subagent, delegate or thread.
 ---
 
-# mstack
+# mstack delegate
 
 Judgment only. T3's own instructions cover the mechanics: which tool, waiting, worktrees, settling. Model tiers and clone paths: [profiles/default.md](../../profiles/default.md). Links are relative to this skill's real directory; resolve the symlink first (`readlink -f`).
 
@@ -23,7 +23,7 @@ Do the work yourself unless it won't fit in your context, can run in parallel, i
 
 ## Briefs
 
-Start every brief with `/mstack` as the very first characters. Don't set `role` on `delegate_task`: T3 prepends text and breaks the command.
+Start every brief with `/mstack-delegate` as the very first characters. Don't set `role` on `delegate_task`: T3 prepends text and breaks the command.
 
 - Always: goal, done criteria, out of scope, repo, when to stop and report.
 - For a cheaper tier, also: files, steps and a verify command. The cheaper the tier, the more explicit the steps.
