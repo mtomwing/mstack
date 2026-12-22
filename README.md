@@ -1,6 +1,6 @@
 # mstack
 
-My stack for agentic engineering. Built for me; take ideas, don't adopt wholesale. Inspired by [pstack](https://github.com/cursor/plugins/tree/main/pstack); several skills are adapted from it ([license](LICENSE-pstack)).
+My stack for agentic engineering. Built for me; take ideas, don't adopt wholesale. Inspired by [pstack](https://github.com/cursor/plugins/tree/main/pstack); several skills are adapted from it.
 
 ## Values
 
