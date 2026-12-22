@@ -22,5 +22,6 @@ My stack for agentic engineering. Built for me; take ideas, don't adopt wholesal
 | [`bug-fix`](skills/bug-fix/SKILL.md) | auto | Reproduce, find the cause, fix, prove |
 | [`distill`](skills/distill/SKILL.md) | auto or `/distill` | Turning a brain dump into a plan without filling blanks |
 | [`correct`](skills/correct/SKILL.md) | `/correct` | Turning repeated agent mistakes into checks |
+| [`mstack-engineering`](skills/mstack-engineering/SKILL.md) | auto | My engineering principles |
 
 Settings live in [profiles/default.md](profiles/default.md). Install by linking each `skills/<name>` into `~/.claude/skills/` and `~/.agents/skills/`.
