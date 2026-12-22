@@ -27,6 +27,7 @@ Start every brief with `/mstack` as the very first characters. Don't set `role` 
 
 A reviewer is a read-only child on the profile column the builder didn't use. Brief it with the intent, the base commit and out of scope; ask for real bugs and mismatches with intent, not style.
 
+- A finding counts only when a run proves it: a failing test, a command and its output, a repro. Ask reviewers for that proof; drop findings without it.
 - Verify each finding yourself. Agree: make the smallest fix and prove it. Disagree: reply with evidence (`file:line`, output).
 - Budget 3 rounds, 5 for security, data loss or concurrency. A round with only nits ends it.
 - If review fixes grow the diff meaningfully, stop and ask whoever delegated to you.
