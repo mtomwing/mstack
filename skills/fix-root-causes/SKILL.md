@@ -12,5 +12,3 @@ Fix the fault, not the place where it surfaced. The root cause is the first plac
 - Two fixes that share a premise failed? Write the premise down and test it before a third.
 - Fix the pattern, not the instance. Find every place with the same fault.
 - If the deciding fact took a deep dig, propose the cheap, always-on signal that would have shown it at first look.
-
-Adapted from [pstack](https://github.com/cursor/plugins/tree/main/pstack) by Lauren Tan, MIT License.

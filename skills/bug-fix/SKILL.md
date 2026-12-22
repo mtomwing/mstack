@@ -14,5 +14,3 @@ Be scientific. Every shipped line traces to runtime evidence. A change that "mig
 5. **Commit the failing repro before the fix** when there's a cheap local test path, so history shows it failing then passing. Skip it when the test would be expensive or unclear.
 
 **Reply:** what was broken, the root cause, the fix, how you verified. Paste the failing-then-passing repro output.
-
-Adapted from [pstack](https://github.com/cursor/plugins/tree/main/pstack) by Lauren Tan, MIT License.

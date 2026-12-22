@@ -9,7 +9,7 @@ This repo uses mstack on itself: invoke the `mstack-delegate` skill ([skills/mst
 - Add a skill, rule or principle only after the same failure has shown up twice. Cite both threads or commits in the commit body.
 - Prefer a check or script over prose when one can enforce the rule.
 - Don't add, remove or reword a principle without my explicit approval. Propose it instead.
-- Parts copied from pstack (MIT) get a credit line and are adapted to T3 Code and Claude Code.
+- Parts copied from pstack are adapted to T3 Code and Claude Code. The README credits pstack once; no per-skill credit lines.
 
 ## Skills
 

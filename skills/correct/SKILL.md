@@ -30,5 +30,3 @@ Fix the most frequent classes now, one commit each. Prove each new check fails o
 Keep a table in the repo's agent instruction file that pairs each rule with what enforces it. When I correct you, fix the mistake and add the rule. If the rule was already there and nothing enforces it, that's a repeat: fix it at the highest level in the same change. Drop a rule once its mistake can't happen.
 
 **Reply:** each class with its evidence, the level you picked, and why a higher level didn't work.
-
-Adapted from [pstack](https://github.com/cursor/plugins/tree/main/pstack) by Lauren Tan, MIT License.
