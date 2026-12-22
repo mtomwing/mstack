@@ -9,6 +9,7 @@ It starts small on purpose. A rule or skill gets in only after the same failure 
 - [`mstack`](skills/mstack/SKILL.md): when and how to delegate to other agents.
 - [`mstack-attribution`](skills/mstack-attribution/SKILL.md): mark agent-written text that leaves the session.
 - [`prove-it-works`](skills/prove-it-works/SKILL.md): verify against the real artifact before saying done.
+- [`fix-root-causes`](skills/fix-root-causes/SKILL.md): fix where the system first went wrong, not where it surfaced.
 
 Settings such as model tiers live in [profiles/default.md](profiles/default.md), never in project repos.
 
